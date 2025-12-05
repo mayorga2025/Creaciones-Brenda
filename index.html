@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Brenda Accesorios | Catálogo & Personalización</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top-bar">
+    <div class="brand">
+      <div class="brand-mark">
+        <img src="img/Logo de creaciones Brenda.jpg" alt="Logo Creaciones Brenda">
+      </div>
+      <div>
+        <p class="brand-kicker">Accesorios hechos a mano</p>
+        <p class="brand-name">Brenda</p>
+      </div>
+    </div>
+    <nav class="nav-actions">
+      <a class="ghost" href="#catalogo">Ver catálogo</a>
+      <button class="cart-btn" onclick="finalizarCompra()">
+        <span class="cart-icon" aria-hidden="true">🛍️</span>
+        <span>Finalizar pedido</span>
+        <span class="cart-count" id="contador-carrito">0</span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="hero-content">
+        <p class="eyebrow">Accesorios con intención</p>
+        <h1>Joyas delicadas con un toque personal</h1>
+        <p class="lede">Colección lista para llevar y piezas que puedes personalizar al instante. Hechas a mano, pensadas para ti.</p>
+        <div class="hero-actions">
+          <a class="btn" href="#catalogo">Ver catálogo</a>
+          <a class="ghost" href="#personalizar">Crea tu estilo</a>
+        </div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="hero-badge">Nicaragua · Edición cápsula</div>
+        <img src="img/collares de mujer conjunto.jpg" alt="Colección de collares y aretes" loading="lazy">
+      </div>
+    </section>
+
+    <section class="section" id="catalogo">
+      <div class="section-header">
+        <div>
+          <p class="eyebrow">Colección lista</p>
+          <h2>Catálogo destacado</h2>
+          <p class="section-lede">Piezas curadas para combinar todos los días. Elige y agrégalas al pedido en un clic.</p>
+        </div>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="card-img" style="background-image:url('img/arete de mariposas doradas.jpg');"></div>
+          <div class="card-body">
+            <div>
+              <h3>Aretes mariposa dorada</h3>
+              <p class="muted">Baño dorado ligero, cierre seguro.</p>
+            </div>
+            <div class="card-footer">
+              <span class="price">C$320</span>
+              <button class="btn small" onclick="agregarAlCarrito('Aretes mariposa dorada', 320)">Agregar</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-img" style="background-image:url('img/Pulsera de hilo rojo.jpg');"></div>
+          <div class="card-body">
+            <div>
+              <h3>Pulsera hilo rojo</h3>
+              <p class="muted">Protección con nudo ajustable.</p>
+            </div>
+            <div class="card-footer">
+              <span class="price">C$220</span>
+              <button class="btn small" onclick="agregarAlCarrito('Pulsera hilo rojo', 220)">Agregar</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-img" style="background-image:url('img/cadena con digen de brujula.jpg');"></div>
+          <div class="card-body">
+            <div>
+              <h3>Collar brújula</h3>
+              <p class="muted">Cadena dorada con dije brújula.</p>
+            </div>
+            <div class="card-footer">
+              <span class="price">C$380</span>
+              <button class="btn small" onclick="agregarAlCarrito('Collar brújula', 380)">Agregar</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-img" style="background-image:url('img/digen o collar de corazon.jpg');"></div>
+          <div class="card-body">
+            <div>
+              <h3>Collar corazón dorado</h3>
+              <p class="muted">Dije corazón brillante, largo medio.</p>
+            </div>
+            <div class="card-footer">
+              <span class="price">C$340</span>
+              <button class="btn small" onclick="agregarAlCarrito('Collar corazón dorado', 340)">Agregar</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-img" style="background-image:url('img/conjunto de anillo pulsera y collar en negro.jpg');"></div>
+          <div class="card-body">
+            <div>
+              <h3>Set negro completo</h3>
+              <p class="muted">Anillo, pulsera y collar combinados.</p>
+            </div>
+            <div class="card-footer">
+              <span class="price">C$520</span>
+              <button class="btn small" onclick="agregarAlCarrito('Set negro completo', 520)">Agregar</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-img" style="background-image:url('img/arete dorado con perla.jpg');"></div>
+          <div class="card-body">
+            <div>
+              <h3>Aretes perla dorada</h3>
+              <p class="muted">Toque clásico con perla.</p>
+            </div>
+            <div class="card-footer">
+              <span class="price">C$290</span>
+              <button class="btn small" onclick="agregarAlCarrito('Aretes perla dorada', 290)">Agregar</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-img" style="background-image:url('img/pulsera de color negro con perlas negras.jpg');"></div>
+          <div class="card-body">
+            <div>
+              <h3>Pulsera perlas negras</h3>
+              <p class="muted">Elástica, doble hilera.</p>
+            </div>
+            <div class="card-footer">
+              <span class="price">C$260</span>
+              <button class="btn small" onclick="agregarAlCarrito('Pulsera perlas negras', 260)">Agregar</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-img" style="background-image:url('img/Collar o digen  de luna.jpg');"></div>
+          <div class="card-body">
+            <div>
+              <h3>Collar luna dorada</h3>
+              <p class="muted">Dije de luna, brillo suave.</p>
+            </div>
+            <div class="card-footer">
+              <span class="price">C$360</span>
+              <button class="btn small" onclick="agregarAlCarrito('Collar luna dorada', 360)">Agregar</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-img" style="background-image:url('img/arete de circulo negro.jpg');"></div>
+          <div class="card-body">
+            <div>
+              <h3>Aretes círculo negro</h3>
+              <p class="muted">Minimal negros mate, livianos.</p>
+            </div>
+            <div class="card-footer">
+              <span class="price">C$280</span>
+              <button class="btn small" onclick="agregarAlCarrito('Aretes círculo negro', 280)">Agregar</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-img" style="background-image:url('img/aretes de un rayo .jpg');"></div>
+          <div class="card-body">
+            <div>
+              <h3>Aretes rayo dorado</h3>
+              <p class="muted">Toque moderno, súper ligeros.</p>
+            </div>
+            <div class="card-footer">
+              <span class="price">C$260</span>
+              <button class="btn small" onclick="agregarAlCarrito('Aretes rayo dorado', 260)">Agregar</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-img" style="background-image:url('img/aretes de todo estilo tanto corazones estrellas perla etc.jpg');"></div>
+          <div class="card-body">
+            <div>
+              <h3>Aretes formas mix</h3>
+              <p class="muted">Corazones, estrellas y perlas.</p>
+            </div>
+            <div class="card-footer">
+              <span class="price">C$310</span>
+              <button class="btn small" onclick="agregarAlCarrito('Aretes formas mix', 310)">Agregar</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-img" style="background-image:url('img/aretes de mariposa.jpg');"></div>
+          <div class="card-body">
+            <div>
+              <h3>Aretes mariposa celeste</h3>
+              <p class="muted">Alas celeste-rosa, cierre seguro.</p>
+            </div>
+            <div class="card-footer">
+              <span class="price">C$300</span>
+              <button class="btn small" onclick="agregarAlCarrito('Aretes mariposa celeste', 300)">Agregar</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-img" style="background-image:url('img/Collar de cuarso.jpg');"></div>
+          <div class="card-body">
+            <div>
+              <h3>Collar cuarzo rosa</h3>
+              <p class="muted">Piedra natural con brillo suave.</p>
+            </div>
+            <div class="card-footer">
+              <span class="price">C$420</span>
+              <button class="btn small" onclick="agregarAlCarrito('Collar cuarzo rosa', 420)">Agregar</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-img" style="background-image:url('img/Collar o digen de estrella.jpg');"></div>
+          <div class="card-body">
+            <div>
+              <h3>Collar estrella dorada</h3>
+              <p class="muted">Dije estrella minimal dorado.</p>
+            </div>
+            <div class="card-footer">
+              <span class="price">C$360</span>
+              <button class="btn small" onclick="agregarAlCarrito('Collar estrella dorada', 360)">Agregar</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-img" style="background-image:url('img/collar con digen de ancla.jpg');"></div>
+          <div class="card-body">
+            <div>
+              <h3>Collar ancla marino</h3>
+              <p class="muted">Cadena media con ancla dorada.</p>
+            </div>
+            <div class="card-footer">
+              <span class="price">C$350</span>
+              <button class="btn small" onclick="agregarAlCarrito('Collar ancla marino', 350)">Agregar</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-img" style="background-image:url('img/collar con digen de mariposa de color celeste y rosado.jpg');"></div>
+          <div class="card-body">
+            <div>
+              <h3>Collar mariposa color</h3>
+              <p class="muted">Dije mariposa celeste y rosa.</p>
+            </div>
+            <div class="card-footer">
+              <span class="price">C$380</span>
+              <button class="btn small" onclick="agregarAlCarrito('Collar mariposa color', 380)">Agregar</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-img" style="background-image:url('img/collares con digen de cruz.jpg');"></div>
+          <div class="card-body">
+            <div>
+              <h3>Collar cruz fina</h3>
+              <p class="muted">Cruz delgada dorada, diario.</p>
+            </div>
+            <div class="card-footer">
+              <span class="price">C$340</span>
+              <button class="btn small" onclick="agregarAlCarrito('Collar cruz fina', 340)">Agregar</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-img" style="background-image:url('img/collares de digen de ying y yang.jpg');"></div>
+          <div class="card-body">
+            <div>
+              <h3>Collar Yin Yang</h3>
+              <p class="muted">Dije Yin Yang, tono dual.</p>
+            </div>
+            <div class="card-footer">
+              <span class="price">C$320</span>
+              <button class="btn small" onclick="agregarAlCarrito('Collar Yin Yang', 320)">Agregar</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-img" style="background-image:url('img/pulsera de manila de color negro y rojo.jpg');"></div>
+          <div class="card-body">
+            <div>
+              <h3>Pulsera manila negro/rojo</h3>
+              <p class="muted">Resistente, doble tono.</p>
+            </div>
+            <div class="card-footer">
+              <span class="price">C$240</span>
+              <button class="btn small" onclick="agregarAlCarrito('Pulsera manila negro/rojo', 240)">Agregar</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-img" style="background-image:url('img/pulseras doradas de diversos estilos.jpg');"></div>
+          <div class="card-body">
+            <div>
+              <h3>Pulseras doradas mix</h3>
+              <p class="muted">Set variado de dorados.</p>
+            </div>
+            <div class="card-footer">
+              <span class="price">C$360</span>
+              <button class="btn small" onclick="agregarAlCarrito('Pulseras doradas mix', 360)">Agregar</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-img" style="background-image:url('img/llaveros tejidos .jpg');"></div>
+          <div class="card-body">
+            <div>
+              <h3>Llaveros tejidos</h3>
+              <p class="muted">Hechos a mano, colores vivos.</p>
+            </div>
+            <div class="card-footer">
+              <span class="price">C$180</span>
+              <button class="btn small" onclick="agregarAlCarrito('Llaveros tejidos', 180)">Agregar</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-img" style="background-image:url('img/llavero de stich.jpg');"></div>
+          <div class="card-body">
+            <div>
+              <h3>Llavero Stitch</h3>
+              <p class="muted">Detalle tierno para mochilas.</p>
+            </div>
+            <div class="card-footer">
+              <span class="price">C$190</span>
+              <button class="btn small" onclick="agregarAlCarrito('Llavero Stitch', 190)">Agregar</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section alt" id="personalizar">
+      <div class="section-header">
+        <div>
+          <p class="eyebrow">Personaliza en segundos</p>
+          <h2>Diseña tu accesorio único</h2>
+          <p class="section-lede">Combina base, dije y acabado. Añade una nota si deseas iniciales o instrucciones especiales.</p>
+        </div>
+        <div class="pill">Personalizado</div>
+      </div>
+
+      <div class="builder">
+        <div class="field">
+          <label for="base-select">1. Elige la base</label>
+          <select id="base-select">
+            <option value="Cadena dorada fina" data-img="img/cadena.jpg">Cadena dorada fina</option>
+            <option value="Cadena plateada" data-img="img/cadena .jpg">Cadena plateada</option>
+            <option value="Pulsera hilo rojo" data-img="img/Pulsera de hilo rojo.jpg">Pulsera hilo rojo</option>
+            <option value="Pulsera de perlas" data-img="img/Collar o pulsera de perla.jpg">Pulsera de perlas</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="dije-select">2. Elige el dije</label>
+          <select id="dije-select">
+            <option value="Corazón dorado" data-img="img/digen o collar de corazon.jpg">Corazón dorado</option>
+            <option value="Inicial dorada" data-img="img/digen de la inicial d.jpg">Inicial dorada</option>
+            <option value="Luna creciente" data-img="img/Collar o digen  de luna.jpg">Luna creciente</option>
+            <option value="Mariposa color" data-img="img/collar con digen de mariposa de color celeste y rosado.jpg">Mariposa color</option>
+            <option value="Yin Yang" data-img="img/collares de digen de ying y yang.jpg">Yin Yang</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="acabado-select">3. Color / acabado</label>
+          <select id="acabado-select">
+            <option value="Baño en oro">Baño en oro</option>
+            <option value="Plata pulida">Plata pulida</option>
+            <option value="Rose gold">Rose gold</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="nota-input">Nota opcional (inicial, talla, etc.)</label>
+          <input id="nota-input" type="text" placeholder="Ej: Inicial B, muñeca 16 cm">
+        </div>
+        <div class="preview">
+          <div class="preview-item">
+            <p class="muted" id="preview-base-label">Base seleccionada</p>
+            <img id="preview-base" src="img/cadena.jpg" alt="Vista base" loading="lazy">
+          </div>
+          <div class="preview-item">
+            <p class="muted" id="preview-dije-label">Dije seleccionado</p>
+            <img id="preview-dije" src="img/digen o collar de corazon.jpg" alt="Vista dije" loading="lazy">
+          </div>
+        </div>
+        <div class="builder-actions">
+          <button class="btn" onclick="agregarPersonalizado()">Agregar al pedido</button>
+          <p class="muted">Precio se confirma por WhatsApp según materiales.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div>
+      <p class="brand-name">Brenda</p>
+      <p class="muted">Accesorios hechos a mano desde Nicaragua.</p>
+    </div>
+    <div class="footer-links">
+      <a href="https://www.instagram.com" target="_blank" rel="noreferrer">Instagram</a>
+      <a href="https://www.facebook.com/share/1BXLTisPRv/" target="_blank" rel="noreferrer">Facebook</a>
+      <a href="mailto:hola@brenda.com">Correo</a>
+    </div>
+  </footer>
+
+  <div id="flash" class="flash" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
